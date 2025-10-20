@@ -63,6 +63,16 @@ namespace Abramov_PR07_GIT.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap иаз__1_ {
+            get {
+                object obj = ResourceManager.GetObject("иаз (1)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Райан_Гослинг {
             get {
                 object obj = ResourceManager.GetObject("Райан Гослинг", resourceCulture);
