@@ -16,5 +16,20 @@ namespace Abramov_PR07_GIT
         {
             InitializeComponent();
         }
+
+        public bool IsValidUser ( string login, string password )
+        {
+            return login == "admin" && password == "admin";       
+        }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            if (IsValidUser(textBox1.Text, textBox2.Text))
+            {
+                Form2 form = new Form2();
+                form.Show();
+                this.Hide();
+            }
+        }
     }
 }
